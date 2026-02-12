@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Applicant Registration</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <h1> Loan Eligibility & EMI Calculator</h1>
+
+  <div class="main-wrapper">
+
+    <!-- FORM SECTION -->
+    <div class="card">
+      <h2>Form Section</h2>
+
+      <form id="ApplicantForm">
+
+        <div class="field">
+          <label>Applicant Name</label>
+          <input type="text" id="name">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="field">
+          <label>Age</label>
+          <input type="text" id="age">
+          <span class="error" id="ageError"></span>
+        </div>
+
+        <div class="field">
+          <label>Monthly Salary</label>
+          <input type="text" id="monthlySalary">
+          <span class="error" id="monthlySalaryError"></span>
+        </div>
+
+        <div class="field">
+            <label>Loan Amount</label>
+            <input type="text" id="loanAmount">
+            <span class="error" id="loanAmountError"></span>
+        </div>
+
+        <div class="field">
+            <label>Loan Duration</label>
+            <input type="text" id="loanDuration">
+            <span class="error" id="loanDurationError"></span>
+        </div>
+     
+
+       
+
+        <div class="btn-wrapper">
+          <button type="submit">Submit</button>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- DETAILS SECTION -->
+    <div class="card">
+      <h2>Details Section</h2>
+
+      <p class="success" id="successMsg"></p>
+
+      <div class="details">
+        <p><strong>Applicant Name:</strong> <span id="dName"></span></p>
+        <p><strong>Annual Income:</strong> <span id="dAnnualIncome"></span></p>
+        <p><strong>Loan Eligibility Status:</strong> <span id="dEligibility"></span></p>
+
+        <hr>
+
+        <p><strong>Total Payable Amount:</strong> <span id="dTotalAmount"></span></p>
+        <p><strong>Monthly EMI:</strong> <span id="dEMI"></span></p>
+
+        <hr>
+        <p><strong>EMI Category :</strong> <span id="dEMIcategory"></span></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
